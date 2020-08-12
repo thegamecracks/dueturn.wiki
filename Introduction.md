@@ -8,3 +8,4 @@ Example:
 with BattleEnvironment(fighters=[player_fighter, boss]) as battle:
     battle.begin_battle(player_fighter, boss)
 ```
+# To be completed
